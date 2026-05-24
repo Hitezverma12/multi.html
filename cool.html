@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Using Functions</title>
+</head>
+<body>
+
+<h2>Multiplication Using Functions</h2>
+
+<p id="result"></p>
+
+<script>
+
+function multiply(a, b) {
+
+    if (b === undefined) {
+        return "Second number is undefined";
+    }
+
+    return a * b;
+}
+
+document.getElementById("result").innerHTML =
+    multiply(5, 4) + "<br>" +
+    multiply(7);
+
+</script>
+
+</body>
+</html>
